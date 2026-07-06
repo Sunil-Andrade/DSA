@@ -1,0 +1,19 @@
+
+class MovingZero {
+    public static void main(String[] args) {
+        int[] nums = { 0, 0, 1, 2, 0, 3 };
+        int write = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] != 0) {
+                nums[write] = nums[i];
+                write++;
+            }
+        }
+
+        for (int i = write; i < nums.length; i++) {
+            nums[i] = 0;
+        }
+
+    }
+}

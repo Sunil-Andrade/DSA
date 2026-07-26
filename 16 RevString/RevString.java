@@ -1,7 +1,7 @@
 
 public class RevString {
     public static void main(String[] args) {
-        String word = "Hello";
+        String word = " Hello World ";
 
         int end = word.length() - 1;
 
@@ -36,3 +36,38 @@ public class RevString {
         System.out.println(rev);
     }
 }
+
+/*
+ * class Solution {
+ * public String reverseWords(String s) {
+ * int start = s.length() - 1;
+ * int end = s.length() - 1;
+ * 
+ * StringBuilder sb = new StringBuilder();
+ * 
+ * while (start >= 0) {
+ * while (start >= 0 && s.charAt(start) != ' ') {
+ * start--;
+ * }
+ * 
+ * if (start+1 == 0) {
+ * for (int i = start + 1; i <= end; i++) {
+ * if(s.charAt(i)!=' ')
+ * sb.append(s.charAt(i));
+ * }
+ * } else {
+ * for (int i = start + 1; i <= end; i++) {
+ * if(s.charAt(i)!=' ')
+ * sb.append(s.charAt(i));
+ * }
+ * sb.append(' ');
+ * }
+ * 
+ * start--;
+ * end = start;
+ * 
+ * }
+ * return sb.toString();
+ * }
+ * }
+ */

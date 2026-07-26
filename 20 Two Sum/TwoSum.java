@@ -6,7 +6,7 @@ public class TwoSum {
     public static void main(String[] args) {
         int[] num = { 2, 7, 11, 15 };
 
-        int target = 18;
+        int target = 9;
 
         HashMap<Integer, Integer> hm = new HashMap<>();
 
